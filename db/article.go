@@ -17,7 +17,6 @@ type Article struct {
 	// 文章类型，分为穿搭美食彩妆影视职场情感家居游戏旅行健身
 	Category string `json:"category" gorm:"size:50"`
 
-
 	UserID string `json:"user_id" gorm:"size:191"`
 	User   User   `json:"user" gorm:"foreignKey:UserID;references:ID"`
 }
